@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Temporizador Pomodoro para gestionar sesiones de trabajo y descanso">
+  <title>Pomodoro Timer</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <main class="app">
+
+    <h1>Pomodoro Timer</h1>
+
+    <p class="mode-label" id="mode-label">
+      Trabajo
+    </p>
+
+    <div
+      class="timer"
+      role="timer"
+      aria-live="polite"
+      aria-atomic="true"
+    >
+      <span
+        class="timer__time"
+        id="timer-display"
+      >
+        25:00
+      </span>
+    </div>
+
+    <section aria-label="Controles del temporizador">
+
+      <button
+        id="btn-reset"
+        type="button"
+        aria-label="Reiniciar temporizador"
+      >
+        Reiniciar
+      </button>
+
+      <button
+        id="btn-start"
+        type="button"
+        aria-label="Iniciar temporizador"
+      >
+        Iniciar
+      </button>
+
+    </section>
+
+    <div class="stat">
+      <span id="cycles-display">0</span>
+      <span>Pomodoros completados</span>
+    </div>
+
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
